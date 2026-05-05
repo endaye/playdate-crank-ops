@@ -1,0 +1,23 @@
+# Playdate build output
+build/
+*.pdx/
+*.pdz
+
+# Playdate simulator/runtime artifacts
+Data/
+Games/
+Screenshots/
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log

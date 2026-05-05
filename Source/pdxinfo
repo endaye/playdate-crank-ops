@@ -1,0 +1,7 @@
+name=AI Remote
+author=Codex
+description=Minimal Playdate remote AI controller prototype
+bundleID=com.example.ai-remote
+imagePath=
+version=1.0.0
+buildNumber=1
