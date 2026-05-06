@@ -4,6 +4,7 @@ build/
 *.pdz
 
 # Playdate simulator/runtime artifacts
+.sentry-native/
 Data/
 Games/
 Screenshots/
